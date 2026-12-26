@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+runs/
+data/affectnet8/
+data/extracted/
+data/features/
+!data/
+!data/manifests/
+!data/manifests/**
+logs/
+results/pien/evaluations/

@@ -8,6 +8,28 @@ Author: **Weihang Yuan**
 Affiliation: School of Information Science and Technology, Beijing Forestry University  
 Contact: yuanweihang810@gmail.com
 
+## PIEN active-view study (release `pien-ivc-v1.0`)
+
+This repository also contains a versioned PIEN reproducibility release for:
+
+> **PIEN: Gated Recurrence versus Matched Self-Attention for Active-View FER
+> on CC-FER**
+
+The `pien/` directory provides:
+
+- PIEN, matched four-head self-attention, GRU, and causal-convolution code;
+- source-group nested cross-validation, fixed-action, calibration, ablation,
+  and profiling scripts;
+- the factor and nested-CV manifests;
+- five primary core-only PIEN checkpoints;
+- primary machine-readable summaries and corrected profiling results;
+- data provenance, ethics, and release notes.
+
+See [`pien/README.md`](pien/README.md) and
+[`pien/DATA_PROVENANCE.md`](pien/DATA_PROVENANCE.md). The release is tagged
+`pien-ivc-v1.0` and does not claim AGI, consciousness, or a direct recurrent
+state-to-classifier inference path.
+
 ---
 
 ## Why this repository
@@ -76,6 +98,7 @@ The repository also releases **CC-FER**, an instance-disjoint cross-condition pr
 ## Repository structure
 
     .
+    |-- pien/                       PIEN v1.0 code, manifests, results, checkpoints, provenance
     |-- autodl_rafdb/
     |   |-- train_rafdb.py          # RAF-DB training (Euler/Orth/Heun/TPR/SE/CBAM/ResNet-34)
     |   |-- train_cale.py           # CC-FER training (M and U settings)
@@ -145,7 +168,12 @@ Dataset description (from the dataset release):
       surprise/
       natural/
 
-The loader scans **both .jpg and .png**, groups files by the instance prefix (for example angry100), and infers the four conditions per instance from brightness and Laplacian energy. The _original image is forced to the standard condition.
+The loader scans **both .jpg and .png**, groups files by the instance prefix
+(for example `angry100`), and infers the four conditions per instance from
+brightness and Laplacian energy. The `_original` image is forced to the
+standard condition. The nominal `lowres` generator code token implements
+Gaussian blur; the PIEN study therefore treats it as a reconstructed
+low-Laplacian/blur stratum rather than a preserved physical resolution label.
 
 RAF-DB layout:
 

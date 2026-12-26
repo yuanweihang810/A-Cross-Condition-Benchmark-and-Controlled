@@ -1,0 +1,52 @@
+{
+  "with_residual_stop": {
+    "pien": {
+      "parameters_core": 817350,
+      "parameters_temporal": 111168,
+      "parameters_nontemporal": 706182,
+      "latency_ms_5view_feature_episode": 7.4137294921875,
+      "flops_5view_feature_episode": 5914240
+    },
+    "transformer_matched": {
+      "parameters_core": 819878,
+      "parameters_temporal": 113696,
+      "parameters_nontemporal": 706182,
+      "latency_ms_5view_feature_episode": 8.3059423828125,
+      "flops_5view_feature_episode": 8154240
+    },
+    "transformer_flop_matched": {
+      "parameters_core": 745862,
+      "parameters_temporal": 39680,
+      "parameters_nontemporal": 706182,
+      "latency_ms_5view_feature_episode": 8.35250390625,
+      "flops_5view_feature_episode": 5921280
+    }
+  },
+  "pure_architecture_no_residual_no_stop": {
+    "pien": {
+      "parameters_core": 815526,
+      "parameters_temporal": 111168,
+      "parameters_nontemporal": 704358,
+      "latency_ms_5view_feature_episode": 6.87570751953125,
+      "flops_5view_feature_episode": 5897472
+    },
+    "transformer_matched": {
+      "parameters_core": 818054,
+      "parameters_temporal": 113696,
+      "parameters_nontemporal": 704358,
+      "latency_ms_5view_feature_episode": 7.78155615234375,
+      "flops_5view_feature_episode": 8137472
+    },
+    "transformer_flop_matched": {
+      "parameters_core": 744038,
+      "parameters_temporal": 39680,
+      "parameters_nontemporal": 704358,
+      "latency_ms_5view_feature_episode": 7.8023271484375,
+      "flops_5view_feature_episode": 5904512
+    }
+  },
+  "shared_convnext_tiny": {
+    "parameters": 28589128,
+    "latency_ms_per_view_uncached": 2.67567626953125
+  }
+}

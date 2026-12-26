@@ -1,0 +1,41 @@
+{
+  "manifest_rows": 25660,
+  "mapped_rows": 25660,
+  "instances": 1283,
+  "condition_counts": {
+    "bright": 6415,
+    "dark": 6415,
+    "lowres": 6415,
+    "standard": 6415
+  },
+  "exactly_five_per_condition": true,
+  "originals_forced_standard": true,
+  "failures": [],
+  "factor_source": "official CALE release loader rule",
+  "semantic_note": "The nominal lowres generator code token implements Gaussian blur. The released loader labels are reconstructed low-Laplacian/blur strata, not preserved physical resolution labels.",
+  "generation_log_available": false,
+  "geometry_interpretation": "The recovered local 20-view generator applies one independently sampled affine transform (rotation, translation and small scale) to each generated view. Therefore filenames do not encode five globally stable geometry IDs. Condition is the only supported cross-instance action semantics; replicate number is audit-only.",
+  "audit_margin_quantiles": {
+    "brightness_gap_dark_rest": [
+      0.00038008391857147217,
+      0.07159783840179444,
+      0.12170840799808502,
+      0.18024241775274277,
+      0.24992722272872925
+    ],
+    "brightness_gap_rest_bright": [
+      0.0002498626708984375,
+      0.07077731490135193,
+      0.12974783778190613,
+      0.19345801472663876,
+      0.2582787871360779
+    ],
+    "laplacian_gap_lowres_standard": [
+      1.1220574378967285e-05,
+      0.0005305916070938111,
+      0.01791536435484886,
+      0.0524262919090688,
+      0.11452837288379669
+    ]
+  }
+}

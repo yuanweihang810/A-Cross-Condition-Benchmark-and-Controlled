@@ -1,0 +1,113 @@
+{
+  "pien": {
+    "core_parameters": 815526,
+    "batch_1": {
+      "cached_core": {
+        "mean_ms": 5.7818601703643795,
+        "std_ms": 0.34678545947300665,
+        "ci95_low_ms": 5.598883211612701,
+        "ci95_high_ms": 6.985062456130979,
+        "episodes_per_second": 172.2185791979162
+      },
+      "full_pipeline": {
+        "mean_ms": 19.892391719818114,
+        "std_ms": 0.38631213436960943,
+        "ci95_low_ms": 19.586385583877565,
+        "ci95_high_ms": 21.084363842010497,
+        "episodes_per_second": 50.203239174592525
+      },
+      "full_pipeline_peak_allocated_mb": 134.3486328125
+    },
+    "batch_16": {
+      "cached_core": {
+        "mean_ms": 5.8193611145019535,
+        "std_ms": 0.610334869219561,
+        "ci95_low_ms": 5.6381671786308285,
+        "ci95_high_ms": 6.801679301261897,
+        "episodes_per_second": 2737.850788349128
+      },
+      "full_pipeline": {
+        "mean_ms": 37.64085439046224,
+        "std_ms": 0.06412623451770802,
+        "ci95_low_ms": 37.53252964019775,
+        "ci95_high_ms": 37.77681941986084,
+        "episodes_per_second": 424.55310726821376
+      },
+      "full_pipeline_peak_allocated_mb": 349.435546875
+    }
+  },
+  "transformer_matched": {
+    "core_parameters": 818054,
+    "batch_1": {
+      "cached_core": {
+        "mean_ms": 6.4096969842910765,
+        "std_ms": 0.4238384103046627,
+        "ci95_low_ms": 6.223216795921326,
+        "ci95_high_ms": 7.958895874023435,
+        "episodes_per_second": 155.44868001219515
+      },
+      "full_pipeline": {
+        "mean_ms": 20.37994176864624,
+        "std_ms": 0.5020820323738252,
+        "ci95_low_ms": 20.03658208847046,
+        "ci95_high_ms": 21.727992248535156,
+        "episodes_per_second": 49.005101376108776
+      },
+      "full_pipeline_peak_allocated_mb": 134.3642578125
+    },
+    "batch_16": {
+      "cached_core": {
+        "mean_ms": 6.8409866491953535,
+        "std_ms": 0.5470100287965153,
+        "ci95_low_ms": 6.536475145816803,
+        "ci95_high_ms": 8.269969511032103,
+        "episodes_per_second": 2330.071038841669
+      },
+      "full_pipeline": {
+        "mean_ms": 37.748958841959634,
+        "std_ms": 0.07435203782868302,
+        "ci95_low_ms": 37.640816116333006,
+        "ci95_high_ms": 37.89836025238037,
+        "episodes_per_second": 423.3477104715135
+      },
+      "full_pipeline_peak_allocated_mb": 349.5048828125
+    }
+  },
+  "transformer_flop_matched": {
+    "core_parameters": 744038,
+    "batch_1": {
+      "cached_core": {
+        "mean_ms": 6.538996481895447,
+        "std_ms": 0.48061603411554377,
+        "ci95_low_ms": 6.290839278697968,
+        "ci95_high_ms": 8.089011335372922,
+        "episodes_per_second": 152.31968312339328
+      },
+      "full_pipeline": {
+        "mean_ms": 21.009992027282713,
+        "std_ms": 1.0886274652668113,
+        "ci95_low_ms": 20.038988208770753,
+        "ci95_high_ms": 23.71722226142883,
+        "episodes_per_second": 47.53265658370676
+      },
+      "full_pipeline_peak_allocated_mb": 134.08203125
+    },
+    "batch_16": {
+      "cached_core": {
+        "mean_ms": 6.606357351938883,
+        "std_ms": 0.13891411257287797,
+        "ci95_low_ms": 6.514661633968354,
+        "ci95_high_ms": 6.930329716205597,
+        "episodes_per_second": 2413.1629834245414
+      },
+      "full_pipeline": {
+        "mean_ms": 37.84091084798177,
+        "std_ms": 0.1140453969590039,
+        "ci95_low_ms": 37.717973136901854,
+        "ci95_high_ms": 38.08199644088745,
+        "episodes_per_second": 422.26321383460346
+      },
+      "full_pipeline_peak_allocated_mb": 349.22265625
+    }
+  }
+}
